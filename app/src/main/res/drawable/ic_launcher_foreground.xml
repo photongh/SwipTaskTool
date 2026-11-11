@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Task Card Back shadow -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M34,36h44a8,8 0,0 1,8 8v36a8,8 0,0 1,-8 8H34a8,8 0,0 1,-8 -8V44a8,8 0,0 1,8 -8z" />
+
+    <!-- Main Task Card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,32h48a8,8 0,0 1,8 8v36a8,8 0,0 1,-8 8H30a8,8 0,0 1,-8 -8V40a8,8 0,0 1,8 -8z" />
+
+    <!-- Card Header Bar -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M30,32h48v12H30z" />
+
+    <!-- Sparkle / Clean Center -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M54,58m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+
+    <!-- Sparkle Star -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44l2.5,7.5L64,54l-7.5,2.5L54,64l-2.5,-7.5L44,54l7.5,-2.5z" />
+</vector>

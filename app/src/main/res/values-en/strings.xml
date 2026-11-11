@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">SwipTaskTool</string>
+    <string name="app_title">SwipTaskTool</string>
+    <string name="system_apps_show">System Apps: Show</string>
+    <string name="system_apps_hide">System Apps: Hide</string>
+    <string name="desc_filter">Filter</string>
+    <string name="desc_settings">Settings</string>
+    <string name="desc_refresh">Refresh</string>
+    <string name="desc_one_key_clean">One-Key Clean</string>
+    <string name="msg_no_running_apps">No running apps</string>
+    <string name="label_system">System</string>
+    <string name="desc_remove_from_exclude">Remove from exclude list</string>
+    <string name="desc_add_to_exclude">Add to exclude list</string>
+
+    <string name="title_settings">Settings &amp; Event Sequence</string>
+    <string name="desc_back">Back</string>
+    <string name="title_custom_event_sequence">Custom Event Sequence</string>
+    <string name="subtitle_event_sequence">Execute in order when swiping Task or manually triggered</string>
+    <string name="desc_add_step">Add Step</string>
+    <string name="action_add_step">Add Step</string>
+    <string name="msg_no_steps">No steps yet. Click \"Add Step\" to create a sequence.</string>
+    <string name="title_exclude_management">Exclude Management (%d)</string>
+    <string name="subtitle_exclude_management">Excluded apps will not run custom clean events</string>
+    <string name="msg_no_excluded_apps">No excluded apps</string>
+    <string name="action_remove">Remove</string>
+    <string name="step_type_delay">Delay</string>
+    <string name="format_delay_ms">%d ms</string>
+    <string name="step_type_toast">Toast Notification</string>
+    <string name="placeholder_custom_content">(Custom content)</string>
+    <string name="step_type_snackbar">Snackbar Notification</string>
+    <string name="step_type_force_stop">Force Stop (ForceStop)</string>
+    <string name="desc_force_stop">Terminate app process</string>
+    <string name="desc_move_up">Move Up</string>
+    <string name="desc_move_down">Move Down</string>
+    <string name="desc_edit">Edit</string>
+    <string name="desc_delete">Delete</string>
+    <string name="dialog_title_add_step">Add Event Step</string>
+    <string name="label_select_step_type">Select step type:</string>
+    <string name="label_delay_ms">Delay duration (ms)</string>
+    <string name="label_notification_text">Notification text content</string>
+    <string name="desc_force_stop_detail">Force stop the app process</string>
+    <string name="action_add">Add</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="dialog_title_edit_step">Edit Step Parameters</string>
+    <string name="msg_force_stop_no_params">ForceStop step requires no special parameters</string>
+    <string name="action_save">Save</string>
+
+    <string name="default_force_stopped_msg">Force stopped</string>
+    <string name="default_toast_msg">Toast Notification</string>
+    <string name="default_snackbar_msg">Snackbar Notification</string>
+    <string name="msg_no_apps_to_clean">No running apps to clean currently</string>
+    <string name="msg_start_cleaning">Starting cleaning %d apps…</string>
+    <string name="msg_cleaning_completed">One-key clean completed</string>
+    <string name="widget_no_apps_to_clean">Widget: No apps to clean</string>
+    <string name="widget_start_cleaning">One-key clean started (%d apps total)</string>
+    <string name="widget_cleaning_completed">Widget one-key clean completed!</string>
+
+    <string name="nav_clean">Clean</string>
+    <string name="nav_settings">Settings</string>
+    <string name="about_title">About</string>
+    <string name="about_version">Version: %s</string>
+    <string name="about_description">SwipTaskTool is a powerful background cleaning and event sequence automation tool that supports custom actions when swiping tasks.</string>
+</resources>

@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">清屏助手</string>
+    <string name="app_title">清屏助手</string>
+    <string name="system_apps_show">系统应用: 显示</string>
+    <string name="system_apps_hide">系统应用: 隐藏</string>
+    <string name="desc_filter">过滤</string>
+    <string name="desc_settings">设置</string>
+    <string name="desc_refresh">刷新</string>
+    <string name="desc_one_key_clean">一键清理</string>
+    <string name="msg_no_running_apps">暂无运行中的应用</string>
+    <string name="label_system">系统</string>
+    <string name="desc_remove_from_exclude">移出排除名单</string>
+    <string name="desc_add_to_exclude">加入排除名单</string>
+
+    <string name="title_settings">设置与事件序列</string>
+    <string name="desc_back">返回</string>
+    <string name="title_custom_event_sequence">自定义事件序列</string>
+    <string name="subtitle_event_sequence">在划掉 Task 或手动触发时按序执行</string>
+    <string name="desc_add_step">添加步骤</string>
+    <string name="action_add_step">新增步骤</string>
+    <string name="msg_no_steps">暂无步骤，点击“新增步骤”添加事件序列</string>
+    <string name="title_exclude_management">排除名单管理 (%d)</string>
+    <string name="subtitle_exclude_management">以下应用不会执行自定义清理事件</string>
+    <string name="msg_no_excluded_apps">暂无排除的应用</string>
+    <string name="action_remove">移除</string>
+    <string name="step_type_delay">延时</string>
+    <string name="format_delay_ms">%d 毫秒</string>
+    <string name="step_type_toast">Toast 通知</string>
+    <string name="placeholder_custom_content">(内容自定义)</string>
+    <string name="step_type_snackbar">Snackbar 通知</string>
+    <string name="step_type_force_stop">强制停止应用 (ForceStop)</string>
+    <string name="desc_force_stop">终止该应用进程</string>
+    <string name="desc_move_up">上移</string>
+    <string name="desc_move_down">下移</string>
+    <string name="desc_edit">编辑</string>
+    <string name="desc_delete">删除</string>
+    <string name="dialog_title_add_step">新增事件步骤</string>
+    <string name="label_select_step_type">选择步骤类型：</string>
+    <string name="label_delay_ms">延时时长 (毫秒)</string>
+    <string name="label_notification_text">通知文本内容</string>
+    <string name="desc_force_stop_detail">强制停止该应用的进程</string>
+    <string name="action_add">添加</string>
+    <string name="action_cancel">取消</string>
+    <string name="dialog_title_edit_step">编辑步骤参数</string>
+    <string name="msg_force_stop_no_params">ForceStop 步骤无需特殊参数</string>
+    <string name="action_save">保存</string>
+
+    <string name="default_force_stopped_msg">已强制停止</string>
+    <string name="default_toast_msg">Toast 通知</string>
+    <string name="default_snackbar_msg">Snackbar 通知</string>
+    <string name="msg_no_apps_to_clean">当前没有需要清理的运行应用</string>
+    <string name="msg_start_cleaning">开始清理 %d 个应用…</string>
+    <string name="msg_cleaning_completed">一键清理完成</string>
+    <string name="widget_no_apps_to_clean">桌面小部件：没有需要清理的应用</string>
+    <string name="widget_start_cleaning">一键清理开始 (共 %d 个应用)</string>
+    <string name="widget_cleaning_completed">桌面一键清理完成！</string>
+
+    <string name="nav_clean">清理</string>
+    <string name="nav_settings">设置</string>
+    <string name="about_title">关于应用</string>
+    <string name="about_version">版本: %s</string>
+    <string name="about_description">清屏助手是一个强大的后台清理与事件序列自动化工具，支持划掉 Task 时自动触发自定义动作。</string>
+</resources>
