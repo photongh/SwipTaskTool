@@ -4,6 +4,14 @@
 
 SwipTaskTool 是一个高级的 Android 应用兼 Xposed 模块，旨在当用户划掉最近任务（Recent Tasks）或通过桌面小部件触发时，自动化执行自定义的操作序列（如延时、Toast 通知、Snackbar 通知以及强制停止应用）。
 
+## 应用截图 (Screenshots)
+
+<p align="center">
+  <img src="screenshots/Screenshot_20261116_164526.png" width="45%" alt="主界面" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/Screenshot_20261116_165114.png" width="45%" alt="设置界面" />
+</p>
+
 ## 功能特点
 
 - **Xposed / LSPosed 集成**：Hook 系统服务（`ActivityTaskManagerService` 与 `RecentTasks`），精准检测任务被划掉的事件。

@@ -4,6 +4,14 @@ English Documentation | [中文文档](README.md)
 
 SwipTaskTool is an advanced Android app and Xposed module designed to automate custom action sequences (such as delays, toasts, snackbars with dynamic variables like `$name` and `$package`, and force-stopping applications) whenever recent tasks are swiped away or triggered via a home screen widget.
 
+## App Screenshots
+
+<p align="center">
+  <img src="screenshots/Screenshot_20261116_164526.png" width="45%" alt="Main Screen" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/Screenshot_20261116_165114.png" width="45%" alt="Settings Screen" />
+</p>
+
 ## Features
 
 - **Xposed / LSPosed Integration**: Hooks into system server (`ActivityTaskManagerService` & `RecentTasks`) to detect when tasks are removed/swiped away.
