@@ -14,6 +14,20 @@ import kotlinx.coroutines.withContext
 
 object EventExecutor {
 
+    private fun resolveMessage(context: Context, packageName: String, rawMessage: String, defaultResId: Int): String {
+        val resolved = rawMessage.ifEmpty { context.getString(defaultResId) }
+        val pm = context.packageManager
+        val appName = try {
+            val appInfo = pm.getApplicationInfo(packageName, 0)
+            pm.getApplicationLabel(appInfo).toString()
+        } catch (e: Exception) {
+            packageName
+        }
+        return resolved
+            .replace("\$name", appName)
+            .replace("\$package", packageName)
+    }
+
     suspend fun executeSequence(
         context: Context,
         packageName: String,
@@ -28,14 +42,14 @@ object EventExecutor {
                 }
 
                 StepType.TOAST -> {
-                    val msg = step.message.ifEmpty { context.getString(R.string.default_toast_msg) }
+                    val msg = resolveMessage(context, packageName, step.message, R.string.default_toast_msg)
                     withContext(Dispatchers.Main) {
                         Toast.makeText(context, msg, Toast.LENGTH_SHORT).show()
                     }
                 }
 
                 StepType.SNACKBAR -> {
-                    val msg = step.message.ifEmpty { context.getString(R.string.default_snackbar_msg) }
+                    val msg = resolveMessage(context, packageName, step.message, R.string.default_snackbar_msg)
                     withContext(Dispatchers.Main) {
                         if (onSnackbarMessage != null) {
                             onSnackbarMessage(msg)
@@ -69,14 +83,14 @@ object EventExecutor {
                 }
 
                 StepType.TOAST -> {
-                    val msg = step.message.ifEmpty { context.getString(R.string.default_toast_msg) }
+                    val msg = resolveMessage(context, packageName, step.message, R.string.default_toast_msg)
                     Handler(Looper.getMainLooper()).post {
                         Toast.makeText(context, msg, Toast.LENGTH_SHORT).show()
                     }
                 }
 
                 StepType.SNACKBAR -> {
-                    val msg = step.message.ifEmpty { context.getString(R.string.default_snackbar_msg) }
+                    val msg = resolveMessage(context, packageName, step.message, R.string.default_snackbar_msg)
                     Handler(Looper.getMainLooper()).post {
                         Toast.makeText(context, msg, Toast.LENGTH_SHORT).show()
                     }

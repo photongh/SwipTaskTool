@@ -60,4 +60,7 @@
     <string name="about_title">关于应用</string>
     <string name="about_version">版本: %s</string>
     <string name="about_description">清屏助手是一个强大的后台清理与事件序列自动化工具，支持划掉 Task 时自动触发自定义动作。</string>
+    <string name="hint_variables">支持变量: \$name (应用名称), \$package (包名)</string>
+    <string name="settings_open_source">开源仓库</string>
+    <string name="open_source_url">https://github.com/photongh/SwipTaskTool</string>
 </resources>

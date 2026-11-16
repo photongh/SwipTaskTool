@@ -60,4 +60,7 @@
     <string name="about_title">About</string>
     <string name="about_version">Version: %s</string>
     <string name="about_description">SwipTaskTool is a powerful background cleaning and event sequence automation tool that supports custom actions when swiping tasks.</string>
+    <string name="hint_variables">Variables: \$name (App name), \$package (Package name)</string>
+    <string name="settings_open_source">Open Source Repository</string>
+    <string name="open_source_url">https://github.com/photongh/SwipTaskTool</string>
 </resources>
