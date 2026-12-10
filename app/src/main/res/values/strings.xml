@@ -13,6 +13,8 @@
     <string name="desc_add_to_exclude">加入排除名单</string>
 
     <string name="title_settings">设置与事件序列</string>
+    <string name="system_one_key_clean_title">系统一键清理时执行事件序列</string>
+    <string name="system_one_key_clean_description">对系统一键清理移除的应用执行事件序列；不影响本应用或小部件的一键清理。</string>
     <string name="desc_back">返回</string>
     <string name="title_custom_event_sequence">自定义事件序列</string>
     <string name="subtitle_event_sequence">在划掉 Task 或手动触发时按序执行</string>

@@ -14,7 +14,7 @@ SwipTaskTool 是一个高级的 Android 应用兼 Xposed 模块，旨在当用�
 
 ## 功能特点
 
-- **Xposed / LSPosed 集成**：Hook 系统服务（`ActivityTaskManagerService` 与 `RecentTasks`），精准检测任务被划掉的事件。
+- **Xposed / LSPosed 集成**：在支持的 HyperOS 系统中识别手动划除任务；普通任务销毁不会触发清理。不支持的系统不会自动清理。
 - **自定义事件序列**：自由配置多步骤清理动作：
   - **延时 (Delay)**：等待指定的毫秒数。
   - **Toast 通知**：弹出自定义 Toast 提示（支持 `$name` 应用名称和 `$package` 包名变量）。
@@ -26,6 +26,7 @@ SwipTaskTool 是一个高级的 Android 应用兼 Xposed 模块，旨在当用�
   - 支持系统应用显示/隐藏过滤。
 - **一键清理与桌面小部件**：
   - 支持通过桌面 AppWidget 一键触发清理序列。
+  - 设置中可选择系统最近任务的“一键清理”是否执行事件序列，默认关闭；不影响本应用和小部件的一键清理。
 - **多语言支持**：全面支持中文和英文。
 
 ## 技术栈与架构

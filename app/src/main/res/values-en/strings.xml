@@ -13,6 +13,8 @@
     <string name="desc_add_to_exclude">Add to exclude list</string>
 
     <string name="title_settings">Settings &amp; Event Sequence</string>
+    <string name="system_one_key_clean_title">Run sequence on system clear all</string>
+    <string name="system_one_key_clean_description">Run the sequence for apps removed by the system clear-all action. Does not affect this app or widget cleanup.</string>
     <string name="desc_back">Back</string>
     <string name="title_custom_event_sequence">Custom Event Sequence</string>
     <string name="subtitle_event_sequence">Execute in order when swiping Task or manually triggered</string>

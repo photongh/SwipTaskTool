@@ -55,6 +55,9 @@ class ConfigContentProvider : ContentProvider() {
             METHOD_GET_SHOW_SYSTEM_APPS -> {
                 bundle.putBoolean(RESULT_SHOW_SYSTEM_APPS, repo.getShowSystemApps())
             }
+            METHOD_GET_SYSTEM_ONE_KEY_CLEAN -> {
+                bundle.putBoolean(RESULT_SYSTEM_ONE_KEY_CLEAN, repo.getSystemOneKeyClean())
+            }
         }
         return bundle
     }
@@ -67,10 +70,12 @@ class ConfigContentProvider : ContentProvider() {
         const val METHOD_GET_EVENT_SEQUENCE = "get_event_sequence"
         const val METHOD_IS_EXCLUDED = "is_excluded"
         const val METHOD_GET_SHOW_SYSTEM_APPS = "get_show_system_apps"
+        const val METHOD_GET_SYSTEM_ONE_KEY_CLEAN = "get_system_one_key_clean"
 
         const val RESULT_EXCLUDE_LIST = "result_exclude_list"
         const val RESULT_EVENT_SEQUENCE_JSON = "result_event_sequence_json"
         const val RESULT_IS_EXCLUDED = "result_is_excluded"
         const val RESULT_SHOW_SYSTEM_APPS = "result_show_system_apps"
+        const val RESULT_SYSTEM_ONE_KEY_CLEAN = "result_system_one_key_clean"
     }
 }

@@ -34,10 +34,14 @@ class AppConfigRepository private constructor(private val context: Context) {
     private val _showSystemAppsFlow = MutableStateFlow<Boolean>(false)
     val showSystemAppsFlow: StateFlow<Boolean> = _showSystemAppsFlow.asStateFlow()
 
+    private val _systemOneKeyCleanFlow = MutableStateFlow(false)
+    val systemOneKeyCleanFlow: StateFlow<Boolean> = _systemOneKeyCleanFlow.asStateFlow()
+
     init {
         _excludeListFlow.value = getExcludeList()
         _eventSequenceFlow.value = getEventSequence()
         _showSystemAppsFlow.value = getShowSystemApps()
+        _systemOneKeyCleanFlow.value = getSystemOneKeyClean()
     }
 
     fun getExcludeList(): Set<String> {
@@ -103,6 +107,14 @@ class AppConfigRepository private constructor(private val context: Context) {
         notifyChange()
     }
 
+    fun getSystemOneKeyClean(): Boolean = prefs.getBoolean(KEY_SYSTEM_ONE_KEY_CLEAN, false)
+
+    fun setSystemOneKeyClean(enabled: Boolean) {
+        prefs.edit().putBoolean(KEY_SYSTEM_ONE_KEY_CLEAN, enabled).apply()
+        _systemOneKeyCleanFlow.value = enabled
+        notifyChange()
+    }
+
     private fun notifyChange() {
         try {
             context.contentResolver.notifyChange(ConfigContentProvider.CONTENT_URI, null)
@@ -116,6 +128,7 @@ class AppConfigRepository private constructor(private val context: Context) {
         const val KEY_EXCLUDE_LIST = "key_exclude_list"
         const val KEY_EVENT_SEQUENCE = "key_event_sequence"
         const val KEY_SHOW_SYSTEM_APPS = "key_show_system_apps"
+        const val KEY_SYSTEM_ONE_KEY_CLEAN = "key_system_one_key_clean"
 
         @Volatile
         private var INSTANCE: AppConfigRepository? = null

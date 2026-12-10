@@ -19,7 +19,8 @@ import kotlinx.coroutines.withContext
 data class SettingsUiState(
     val steps: List<ActionStep> = emptyList(),
     val excludeSet: Set<String> = emptySet(),
-    val excludeAppsList: List<AppInfo> = emptyList()
+    val excludeAppsList: List<AppInfo> = emptyList(),
+    val systemOneKeyClean: Boolean = false
 )
 
 sealed interface SettingsUserAction {
@@ -28,6 +29,7 @@ sealed interface SettingsUserAction {
     data class DeleteStep(val index: Int) : SettingsUserAction
     data class MoveStep(val fromIndex: Int, val toIndex: Int) : SettingsUserAction
     data class RemoveExcludeApp(val packageName: String) : SettingsUserAction
+    data class SetSystemOneKeyClean(val enabled: Boolean) : SettingsUserAction
 }
 
 class SettingsViewModel(application: Application) : AndroidViewModel(application) {
@@ -38,6 +40,11 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
     val uiState: StateFlow<SettingsUiState> = _uiState.asStateFlow()
 
     init {
+        viewModelScope.launch {
+            repo.systemOneKeyCleanFlow.collect { enabled ->
+                _uiState.update { it.copy(systemOneKeyClean = enabled) }
+            }
+        }
         viewModelScope.launch {
             combine(repo.eventSequenceFlow, repo.excludeListFlow) { steps, excludes ->
                 Pair(steps, excludes)
@@ -90,6 +97,9 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
             }
             is SettingsUserAction.RemoveExcludeApp -> {
                 repo.removeExcludePackage(action.packageName)
+            }
+            is SettingsUserAction.SetSystemOneKeyClean -> {
+                repo.setSystemOneKeyClean(action.enabled)
             }
         }
     }

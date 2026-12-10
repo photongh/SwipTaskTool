@@ -14,7 +14,7 @@ SwipTaskTool is an advanced Android app and Xposed module designed to automate c
 
 ## Features
 
-- **Xposed / LSPosed Integration**: Hooks into system server (`ActivityTaskManagerService` & `RecentTasks`) to detect when tasks are removed/swiped away.
+- **Xposed / LSPosed Integration**: Detects manual task swipes on supported HyperOS systems without treating ordinary task destruction as a swipe. Automatic cleanup is disabled on unsupported systems.
 - **Custom Event Sequences**: Configure custom sequences of actions:
   - **Delay**: Wait for a specified number of milliseconds.
   - **Toast Notification**: Display a custom toast message (supports `$name` and `$package` variables).
@@ -26,6 +26,7 @@ SwipTaskTool is an advanced Android app and Xposed module designed to automate c
   - Toggle visibility of system apps.
 - **One-Key Clean & Home Widget**:
   - Trigger cleanup manually with a home screen widget or one-key clean action.
+  - An optional setting runs the event sequence for tasks removed by the system's clear-all action. It is off by default and does not affect the app or widget cleanup actions.
 - **Multi-language Support**: Fully localized in Chinese and English.
 
 ## Architecture & Tech Stack
